@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "com.research.client.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["PlayerMixin", "GameModeMixin", "PacketListenerMixin", "EntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

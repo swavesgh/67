@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "researchclient",
+  "version": "${version}",
+  "name": "Research Client",
+  "description": "Configurable combat module client.",
+  "environment": "client",
+  "entrypoints": { "client": ["com.research.client.ResearchClient"] },
+  "mixins": ["researchclient.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
